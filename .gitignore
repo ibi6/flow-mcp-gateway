@@ -1,0 +1,9 @@
+node_modules/
+vendor/
+data/
+.env
+*.log
+.DS_Store
+Thumbs.db
+chrome-profile/
+token

@@ -1,0 +1,28 @@
+{
+  "name": "flow-mcp-gateway",
+  "version": "1.0.0",
+  "description": "Standalone OpenAI-compatible HTTP gateway, FIFO task queue, Windows/macOS one-click setup, and self-healing manager for local Google Flow (GTAI-1/flow-mcp).",
+  "type": "module",
+  "main": "src/server.mjs",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "login": "node scripts/login.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "keywords": [
+    "google-flow",
+    "flow-mcp",
+    "mcp",
+    "openai-compatible",
+    "omni-1.2-flash",
+    "veo-3.1",
+    "nano-banana",
+    "ai-video",
+    "gateway"
+  ],
+  "license": "MIT"
+}
